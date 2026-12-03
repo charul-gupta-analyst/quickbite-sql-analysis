@@ -1,5 +1,3 @@
-create database qucikbite_db;
-use qucikbite_db;
 
 -- ==============================================================================
 -- PROJECT-2: QUICKBITE | FOOD DELIVERY OPERATIONS DATABASE
